@@ -12,6 +12,6 @@ so your server api address and server location will be:
 | ------------------ | --------------- | ----------------------- |
 | api.petkit.cn  | China  | cn |
 | api.petktasia.com  | Asia(except China) | asia |
-| api.petkt.com  | North America | north_america |
+| api.petkt.com  | International | international |
 
 *note: if your api adderss is not one of these, please consider submit the address to me.*
